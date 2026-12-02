@@ -45,6 +45,6 @@ Had a few things to deal with this month and fell into a bit of a reading slump.
 </details>
 
 <details markdown="1">
-<summary><strong>December 2026</strong> - 0</summary>
+<summary><strong>December 2026</strong> - Ongoing</summary>
 
 </details>
