@@ -20,7 +20,7 @@ classes: wide
 
 <h2>Monthly Book Archive</h2>
 
-<details>
+<details markdown="1">
   <summary>
     <strong>October 2026</strong> - 3
   </summary>
@@ -44,7 +44,7 @@ classes: wide
   </ul>
 </details>
 
-<details> 
+<details markdown="1">
   <summary>
     <strong>November 2026</strong> - 0
   </summary>
