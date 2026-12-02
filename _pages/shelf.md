@@ -43,8 +43,6 @@ classes: wide
     </li>
   </ul>
 </details>
-
-<details>
       
  <details>
    <summary>
