@@ -43,9 +43,9 @@ classes: wide
     </li>
   </ul>
 </details>
-      
- <details>
-   <summary>
+
+<details> 
+  <summary>
     <strong>November 2026</strong> - 0
   </summary>
   <br> Had a few things to deal with this month and fell into a bit of a reading slump. Back at it this December!
