@@ -21,34 +21,30 @@ classes: wide
 <h2>Monthly Book Archive</h2>
 
 <details markdown="1">
-  <summary>
-    <strong>October 2026</strong> - 3
-  </summary>
+<summary><strong>October 2026</strong> - 3</summary>
 
-  <ol>
-    <li>
-       <strong>Ghachar Ghochar</strong>
-      <br>Vivek Shanbhag
-      <br><em>Fiction · Psychological drama · Novella</em>
-    </li>
-    <li>
-       <strong>Ghost-eye</strong>
-      <br>Amitav Ghosh
-      <br><em>Fiction · Magical Realism · Climate Fiction</em>
-    </li>
-    <li>
-      <strong>I Who Have Never Known Men</strong>
-      <br>Jacqueline Harpman
-      <br><em>Fiction · Dystopian Fiction · Feminist Literature · Speculative Fiction </em>
-    </li>
-  </ul>
+1. **Ghachar Ghochar**  
+   Vivek Shanbhag  
+   *Fiction · Psychological drama · Novella*
+
+2. **Ghost-eye**  
+   Amitav Ghosh  
+   *Fiction · Magical Realism · Climate Fiction*
+
+3. **I Who Have Never Known Men**  
+   Jacqueline Harpman  
+   *Fiction · Dystopian Fiction · Feminist Literature · Speculative Fiction*
+
 </details>
 
 <details markdown="1">
-  <summary>
-    <strong>November 2026</strong> - 0
-  </summary>
-  <br> Had a few things to deal with this month and fell into a bit of a reading slump. Back at it this December!
-  <ul>
-  </ul>
+<summary><strong>November 2026</strong> - 0</summary>
+
+Had a few things to deal with this month and fell into a bit of a reading slump. Back at it this December!
+
+</details>
+
+<details markdown="1">
+<summary><strong>December 2026</strong> - 0</summary>
+
 </details>
