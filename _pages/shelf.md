@@ -10,7 +10,7 @@ classes: wide
 
 ---
 - Currently reading: **If on a Winter's Night a Traveler** - *Italo Calvino*
--                    **The Past Is A Grotesque Animal** - *Tommi Parish*
+  **The Past Is A Grotesque Animal** - *Tommi Parrish*
 
 ---
 
@@ -38,6 +38,7 @@ classes: wide
       <br><em>Fiction · Dystopian Fiction · Feminist Literature · Speculative Fiction </em>
     </li>
     <li>
+      
 <details>
   <summary>
     <strong>November 2026</strong> - 0
