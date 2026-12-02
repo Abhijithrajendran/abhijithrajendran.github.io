@@ -6,10 +6,11 @@ author_profile: true
 classes: wide
 ---
 
-<p style="font-size: 11px; color: #666; font-style: italic; line-height: 1.8; border-left: 2px solid #ccc; padding-left: 12px;">This list has no ranking. No most favourite to least, no order of importance. I update it as I read and reread, watch and rewatch, and discover music as it finds me. What you see here is built with genuine honesty and integrity. I hope it leaves you in a better place than it found you :).</p>
+<p style="font-size: 11px; color: #666; font-style: italic; line-height: 1.8; border-left: 2px solid #ccc; padding-left: 12px;"> I hope this page leaves you in a better place than it found you :).</p>
 
 ---
 - Currently reading: **If on a Winter's Night a Traveler** - *Italo Calvino*
+-                    **The Past Is A Grotesque Animal** - *Tommi Parish*
 
 ---
 
@@ -37,3 +38,12 @@ classes: wide
       <br><em>Fiction · Dystopian Fiction · Feminist Literature · Speculative Fiction </em>
     </li>
     <li>
+<details>
+  <summary>
+    <strong>November 2026</strong> - 0
+  </summary>
+   <ol>
+    <li>
+         Had a few things to deal with this month and fell into a bit of a reading slump. Back at it this December!
+    </li>
+    <li>    
